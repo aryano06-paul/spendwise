@@ -1,3 +1,16 @@
+---
+name: aryan-paul-portfolio
+colors: { room: "#6E726C", room-edge: "#3A3D39", ink: "#0B0C0A", paper: "#F6F6F1", ember: "#FF8A3D", ice: "#6FC7FF" }
+typography:
+  hero: { font: Imbue, weight: 300, size: "clamp(3.5rem, 11vw, 11rem)", lineHeight: 0.86, tracking: -0.03em }
+  statement: { font: Imbue, weight: 300, size: "clamp(1.75rem, 3.4vw, 3.5rem)", lineHeight: 1 }
+  project: { font: Imbue, weight: 300, size: "clamp(1.75rem, 3vw, 3rem)" }
+  label: { font: Martian Mono, weight: 400, size: 11-12px, lineHeight: 1.25 }
+  description: { font: Martian Mono, weight: 400, size: 14px, lineHeight: 1.6 }
+spacing: { margin: 20px, margin-mobile: 16px, target: 44px }
+rounded: 0
+---
+
 # DESIGN.md: Aryan Paul portfolio
 
 ## 1. Theme and atmosphere
@@ -51,6 +64,7 @@ room, liquid, text, frame, terminal, loader.
 ## 7. Motion
 - Headlines rise from a mask: 0.9s `power4.out`, 0.08s stagger.
 - Mono labels scramble once, under 0.5s. Row expand 0.45s. Hover 0.2s.
+- Boxes press to 96%.
 - Quantize 0.5s, in Bayer order.
 - Hidden start states are set by JavaScript only, never by CSS.
 - Reduced motion: no loader, smooth scroll, scramble or moving liquid.

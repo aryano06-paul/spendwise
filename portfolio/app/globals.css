@@ -32,7 +32,7 @@
     scroll-padding-top: 88px;
     -webkit-text-size-adjust: 100%;
   }
-  body { overflow-x: clip; min-width: 320px; -webkit-font-smoothing: antialiased; }
+  body { overflow-x: clip; min-width: 320px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
   ::selection { background: var(--paper); color: var(--ink); }
   :focus-visible { outline: 2px solid var(--paper); outline-offset: 3px; }
   button { cursor: pointer; }
@@ -93,10 +93,10 @@ main, .footer { position: relative; z-index: 1; overflow-x: clip; }
 .box {
   display: inline-flex; align-items: center; justify-content: center; flex: none;
   width: 44px; height: 44px; border: 1px solid var(--paper);
-  transition: background-color 0.2s, color 0.2s;
+  transition: background-color 0.2s, color 0.2s, scale 0.2s ease-out;
 }
 .target { display: inline-flex; align-items: center; min-height: 44px; }
-.contact { display: inline-flex; align-items: center; height: 44px; padding: 0 12px; border: 1px solid var(--paper); transition: background-color 0.2s, color 0.2s; }
+.contact { display: inline-flex; align-items: center; height: 44px; padding: 0 12px; border: 1px solid var(--paper); transition: background-color 0.2s, color 0.2s, scale 0.2s ease-out; }
 .box[aria-pressed="true"], .box[aria-expanded="true"] { background: var(--paper); color: var(--ink); }
 @media (hover: hover) {
   .box:hover, .contact:hover { background: var(--paper); color: var(--ink); }
@@ -106,6 +106,9 @@ main, .footer { position: relative; z-index: 1; overflow-x: clip; }
 @keyframes blink { 50%, 100% { opacity: 0; } }
 .skip { position: fixed; z-index: 60; left: var(--m); top: -80px; padding: 14px; background: var(--ink); }
 .skip:focus { top: 8px; }
+
+.box:active, .contact:active { scale: 0.96; }
+.mono, .desc { text-wrap: pretty; }
 
 /* ---------- Text clears the fixed frame before passing under it ---------- */
 @keyframes under { to { opacity: 0; } }
